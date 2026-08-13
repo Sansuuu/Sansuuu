@@ -1,6 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120024,50:4a0072,100:6a0dad&height=260&section=header&text=Sanskar%20Garg&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=35&animation=fadeIn&desc=AI/ML%20%26%20Full-Stack%20Developer&descAlignY=55&descSize=18&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120024,50:4a0072,100:6a0dad&height=200&section=header" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=45&duration=3500&pause=1000&color=FF2FD4&center=true&vCenter=true&width=700&height=70&lines=SANSKAR+GARG" alt="Sanskar Garg" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=3000&pause=800&color=B026FF&center=true&vCenter=true&width=700&height=40&lines=AI%2FML+%26+Full-Stack+Developer" alt="AI/ML & Full-Stack Developer" />
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=26&duration=3000&pause=800&color=E135FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=100&lines=%3E+Self-taught+full-stack+%2B+AI%2FML+developer;%3E+Building+from+first+principles%2C+no+shortcuts;%3E+Currently+building+Novaryn+%F0%9F%A4%96;%3E+Mastering+DSA+%7C+LLM-assisted+dev+workflows" alt="Typing SVG" />
 
@@ -249,11 +255,16 @@ Other        ███░░░░░░░░░░░░░░░░░░░�
 <!--END_SECTION:waketime-->
 <sub>⚙️ Connect the <a href="https://github.com/marketplace/actions/wakatime-readme-stats">WakaTime README action</a> to auto-populate this section.</sub>
 
-### 🎧 Now Playing
+### 🎧 Coding Playlist
+
 <div>
-<img src="https://novatorem-sanskar.vercel.app/api/spotify" width="60%" alt="Spotify — ADD SPOTIFY WIDGET LINK"/>
+
+[![Spotify](https://img.shields.io/badge/SPOTIFY-Coding_Playlist-1DB954?style=for-the-badge&logo=spotify&logoColor=white&labelColor=0f0026)](https://open.spotify.com/playlist/5OwWe9T85OIJMrxQHJZvqb)
+
+<iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/5OwWe9T85OIJMrxQHJZvqb?utm_source=generator&theme=0" width="60%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+
 </div>
-<sub>Placeholder — deploy <a href="https://github.com/novatorem/novatorem">novatorem</a> and swap in your own Spotify widget URL.</sub>
+<sub>⚠️ GitHub strips <code>&lt;iframe&gt;</code> tags from rendered READMEs, so the embedded player above will only show on platforms that allow raw HTML (e.g. your portfolio site). On GitHub itself, the badge link above is what will actually be clickable.</sub>
 
 </div>
 
