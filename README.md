@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0026,25:1a0033,50:2d0052,75:4a0072,100:6a0dad&height=280&section=header&text=SANSKAR%20GARG&fontSize=70&fontColor=ff2fd4&animation=twinkling&fontAlignY=38&desc=AI%2FML%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=20&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:120024,50:4a0072,100:6a0dad&height=260&section=header&text=Sanskar%20Garg&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=35&animation=fadeIn&desc=AI/ML%20%26%20Full-Stack%20Developer&descAlignY=55&descSize=18&descAlign=50" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=26&duration=3000&pause=800&color=E135FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=100&lines=%3E+Self-taught+full-stack+%2B+AI%2FML+developer;%3E+Building+from+first+principles%2C+no+shortcuts;%3E+Currently+building+Novaryn+%F0%9F%A4%96;%3E+Mastering+DSA+%7C+LLM-assisted+dev+workflows" alt="Typing SVG" />
 
@@ -227,43 +227,6 @@ highlights:
 
 </div>
 
-### 🏆 Trophy Wall
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Sansuuu&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10"/>
-</div>
-
-### 🐍 Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Sansuuu/Sansuuu/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-<sub>⚙️ Generated via GitHub Actions — <a href="https://github.com/Platane/snk">Platane/snk</a>. Add the workflow below to <code>.github/workflows/snake.yml</code> to activate.</sub>
-</div>
-
-```yaml
-name: generate-snake
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk@v3
-        with:
-          github_user_name: Sansuuu
-          outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
-
 <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100%" height="100"/>
 
 ## &nbsp;&nbsp;⟨ 07 ⟩ &nbsp;EXTERNAL_LINKS.sys
@@ -377,6 +340,6 @@ Now      ─┴─ 🔥 Freelancing on real client projects, sharpening C fundam
 
 ![Visitor Badge](https://img.shields.io/badge/dynamic/json?color=b026ff&label=SESSION&style=for-the-badge&labelColor=0f0026&query=%24.count&url=https://api.countapi.xyz/hit/sansuuu-github/readme)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a0dad,25:4a0072,50:2d0052,75:1a0033,100:0f0026&height=150&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a0dad,50:4a0072,100:120024&height=150&section=footer"/>
 
 </div>
